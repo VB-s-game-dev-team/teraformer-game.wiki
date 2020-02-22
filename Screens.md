@@ -7,6 +7,8 @@ This page lists the rules for screens.
 
 **Swithching screens**
 - Use the ```set_screen("[ScreenName]")``` function of ```GlobalStuff```. (acces to that node mentioned below)
+- The previously active screen will get deleted through ```call_deffered()```.
+- If you need to quit the game pass ```""``` as the name of the screen.
 
 **Global variables**
 - All global variables shared by multiple screens are managed using the ```GlobalStuff``` node.
