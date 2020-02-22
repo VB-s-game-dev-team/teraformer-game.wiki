@@ -1,5 +1,12 @@
 This page lists the rules for screens.
 
+*Setting up*
 - Every screen has to be in its separate folder.
 - The folder has to be named the same as the scene file. (the global scene will look for it that way)
-- The default theme for the game is: global_graphics/game_theme.tres
+- The default theme for the game is: ```global_graphics/game_theme.tres```.
+
+*Global variables*
+- All global variables shared by multiple screens are managed using the ```GlobalStuff``` node.
+- This node is always accesible using ```get_parent()``` in the root node of the screen.
+- Never touch the ```_[variable_name]``` variable, instead use the ```[variable_name]``` one.
+- The ```GlobalStuff``` node always emits the ```[variable_name]_changed``` signal when something sets a global variable.
