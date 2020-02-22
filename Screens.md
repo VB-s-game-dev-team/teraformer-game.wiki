@@ -15,3 +15,4 @@ This page lists the rules for screens.
 - This node is always accesible using ```get_parent()``` in the root node of the screen.
 - Never touch the ```_[variable_name]``` variable, instead use the ```[variable_name]``` one.
 - The ```GlobalStuff``` node always emits the ```[variable_name]_changed``` signal when something sets a global variable.
+- If you need to add a global variable, ask VB, as he's the keeper of ```GlobalStuff.tscn``` and everything, that belongs to it.
