@@ -13,6 +13,11 @@ Anything not mentioned is free for all :) .
     * TitleScreen.tscn
 
 # Filip
+* _from res://_
+  * _from Planet/_
+    * Planet.gd
+    * Planet.tscn
+    * PlanetRotationNode.gd
 
 # Rasťa
 * _from res://_
@@ -26,3 +31,7 @@ Anything not mentioned is free for all :) .
     * background.png
     * particle.png
     * title.png
+  * _from Planet/_
+    * background.png
+    * base.png
+    * station.png
