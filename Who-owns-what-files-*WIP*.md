@@ -1,7 +1,16 @@
 This page should serve to remind you about files, you should care about and about files, you shoudn't touch.
 
-# VB
+Anything not mentioned is free for all :) .
 
+# VB
+* _from res://_
+  * GlobalStuff.gd
+  * MainScene.tscn
+  * _from TitleScreen/_
+    * MainMenu.gd
+    * ParticleButton.tscn
+    * ParticleEmitor.gd
+    * TitleScreen.tscn
 
 # Filip
 
@@ -14,3 +23,6 @@ This page should serve to remind you about files, you should care about and abou
     * button_pressed.png
     * _everything else as soon as we give him the required training_
   * _from TitleScreen/_
+    * background.png
+    * particle.png
+    * title.png
