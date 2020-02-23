@@ -1,6 +1,6 @@
 This page should serve to remind you about files, you should care about and about files, you shoudn't touch.
 
-Anything not mentioned is free for all :) .
+Anything not mentioned is free for all :) . (Except the Planet folder. That is probably going to change soon, so just wait for it.)
 
 # VB
 * _from res://_
