@@ -16,3 +16,7 @@ This page lists the rules for screens.
 - Never touch the ```_[variable_name]``` variable, instead use the ```[variable_name]``` one.
 - The ```GlobalStuff``` node always emits the ```[variable_name]_changed``` signal when something sets a global variable.
 - If you need to add a global variable, ask VB, as he's the keeper of ```GlobalStuff.tscn``` and everything, that belongs to it.
+
+**Handling quit requests**
+- If you want your screen to handle the user closing the window, add a ```handle_quit_request()``` func in the root node of your screen.
+- If you don't do so, the game will save the global variables and close on its own
